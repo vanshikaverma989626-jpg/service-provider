@@ -1,7 +1,7 @@
-from django.db import models
-
+from django.db import models #module containing many classes and functions.
+#Model isa class inherited here as category should behave like a Django database model
 # Create your models here.
-class Category(models.Model):       #created a db table for the job category
+class Category(models.Model):       
     name = models.CharField(max_length=50) # name of job
     description = models.TextField()  #work description
     class Meta: # only affects admin display(the spelling of the plural name of the model in the admin interface)
